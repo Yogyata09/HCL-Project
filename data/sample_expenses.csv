@@ -1,0 +1,49 @@
+expense_id,timestamp,merchant,description,amount,payment_method
+exp-01,2026-08-03 09:15,FreshMart Supermarket,Weekly groceries & pantry,134.80,Debit Card
+exp-02,2026-08-06 18:40,City Electric Utility,Monthly power bill,142.00,Bank Transfer
+exp-03,2026-08-09 08:25,Northside Coffee Roasters,Espresso & beans,24.50,Credit Card
+exp-04,2026-08-12 12:10,Metro Rail Pass,Commuter reload,68.00,UPI / Instant
+exp-05,2026-08-15 14:05,Cloud Hosting Pro,Monthly server subscription,42.00,Credit Card
+exp-06,2026-08-19 16:30,FreshMart Supermarket,Produce and dairy,118.40,Debit Card
+exp-07,2026-08-22 19:50,Harbor Bistro,Team dinner,94.00,Credit Card
+exp-08,2026-08-26 11:20,FiberNet Telecom,Gigabit home internet,79.00,Bank Transfer
+exp-09,2026-08-29 15:10,MedPlus Pharmacy,Prescription refill,46.20,Debit Card
+exp-10,2026-08-31 23:45,Shell Fuel Station,Month-end boundary fuel fill,54.00,Credit Card
+exp-11,2026-09-01 00:18,Cornerstone Bakery,Boundary morning bakery purchase,18.60,Debit Card
+exp-12,2026-09-04 17:20,WholeFoods Market,Weekly groceries,158.90,Debit Card
+exp-13,2026-09-07 09:05,City Electric Utility,September power bill,138.50,Bank Transfer
+exp-14,2026-09-10 13:15,Oak Street Kitchen,Client lunch,64.00,Credit Card
+exp-15,2026-09-14 10:45,Apparel & Co Retail,Workwear jacket,148.00,Credit Card
+exp-16,2026-09-17 16:00,Apparel & Co Retail,Partial size return refund,-48.00,Credit Card
+exp-17,2026-09-21 08:40,FiberNet Telecom,Internet billing cycle,79.00,Bank Transfer
+exp-18,2026-09-24 19:00,WholeFoods Market,Household & pantry restock,144.20,Debit Card
+exp-19,2026-09-27 11:30,Cloud Hosting Pro,Monthly cloud suite,42.00,Credit Card
+exp-20,2026-09-30 23:50,Metro Rail Pass,Month-end boundary transit top-up,65.00,UPI / Instant
+exp-21,2026-10-02 10:15,FreshMart Supermarket,Weekly groceries,149.30,Debit Card
+exp-22,2026-10-05 14:20,City Electric Utility,October power bill,131.00,Bank Transfer
+exp-23,2026-10-08 08:50,Northside Coffee Roasters,Coffee & pastries,31.40,UPI / Instant
+exp-24,2026-10-11 17:45,Shell Fuel Station,Highway fuel,62.50,Credit Card
+exp-25,2026-10-14 12:35,Dental Care Clinic,Routine hygiene checkup,115.00,Debit Card
+exp-26,2026-10-18 19:20,FreshMart Supermarket,Groceries & staples,162.80,Debit Card
+exp-27,2026-10-21 15:10,Tech Depot Electronics,USB-C dock & cables,138.00,Credit Card
+exp-28,2026-10-24 09:00,FiberNet Telecom,Monthly fiber plan,79.00,Bank Transfer
+exp-29,2026-10-28 20:15,Harbor Bistro,Dinner out,88.50,Credit Card
+exp-30,2026-10-31 23:52,Cloud Hosting Pro,Month-end boundary SaaS charge,42.00,Credit Card
+exp-31,2026-11-01 00:08,WholeFoods Market,Boundary midnight grocery order,164.50,Debit Card
+exp-32,2026-11-03 09:30,City Electric Utility,November power bill,146.00,Bank Transfer
+exp-33,2026-11-05 13:10,Oak Street Kitchen,Working lunch,74.20,Credit Card
+exp-34,2026-11-07 18:05,FreshMart Supermarket,Weekly groceries,142.75,Debit Card
+exp-35,2026-11-09 11:40,FreshMart Supermarket,Damaged item refund credit,-24.50,Debit Card
+exp-36,2026-11-11 08:20,Northside Coffee Roasters,Coffee subscription & cups,46.80,UPI / Instant
+exp-37,2026-11-13 16:50,FiberNet Telecom,Home internet & backup line,98.00,Bank Transfer
+exp-38,2026-11-14 14:15,Municipal Water Utility,Bi-monthly water assessment,112.00,Bank Transfer
+exp-39,2026-11-16 19:45,Harbor Bistro,Anniversary dinner,168.00,Credit Card
+exp-40,2026-11-18 10:12,Tech Depot Electronics,Ergonomic keyboard & mouse,175.00,Credit Card
+exp-41,2026-11-19 15:30,Tech Depot Electronics,Returned mouse refund,-39.00,Credit Card
+exp-42,2026-11-21 09:05,Cloud Hosting Pro,Compute & storage plan,64.00,Credit Card
+exp-43,2026-11-22 12:00,SaaS Analytics Suite,Annual-split monthly seat,62.00,Credit Card
+exp-44,2026-11-23 17:15,Metro Rail Pass,Transit pass reload,72.00,UPI / Instant
+exp-45,2026-11-24 08:55,Shell Fuel Station,Fuel top-up,58.40,Credit Card
+exp-46,2026-11-25 11:20,MedPlus Pharmacy,Vitamins & wellness,52.30,Debit Card
+exp-47,2026-11-26 16:42,POS TERMINAL #8842,Unmapped local kiosk charge,34.50,Debit Card
+exp-48,2026-11-27 08:15,VENDOR REF 4091,Unclassified direct debit,28.00,Bank Transfer

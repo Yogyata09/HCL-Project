@@ -1,0 +1,15 @@
+issue,rule_applied,rows_affected
+Duplicate transaction rows,Keep first occurrence per expense_id and archive duplicates to duplicates_removed.csv,6
+Missing merchant names,Replace blank merchant strings with 'Unknown Merchant' so Python routes them to Uncategorised,3
+Missing transaction descriptions,Fill blank description cells with 'No description' to avoid null text joins,4
+Inconsistent merchant text casing and extra whitespace,"Trim outer whitespace, collapse repeated spaces, and standardize merchant names to Title Case",107
+Currency symbols in numeric amount strings,"Strip '$' signs, commas, and spaces from amount values before numeric conversion",5
+Missing or non-standard payment_method labels,"Map shorthand variants (upi, CREDIT_CARD, bank xfer) to canonical labels and flag blank/unsupported values as 'Unknown / Other'",19
+Mixed DD/MM/YYYY date formats,Parse DD/MM/YYYY HH:MM timestamps and standardize them to ISO YYYY-MM-DD HH:MM:SS,7
+Invalid timestamps quarantined,"Route unparseable or impossible dates (e.g., 2026-02-30, 25:61) to quarantined_expenses.csv with reason",3
+"Missing, non-numeric, zero, or outlier amounts quarantined","Route blank, text (TBD/ERROR_AMT), $0.00, and extreme (< -$5000) amounts to quarantined_expenses.csv",6
+Unmapped merchants isolated as Uncategorised,Classify matched keywords deterministically and assign unmatched/unknown merchants to 'Uncategorised',6
+Negative refund entries preserved and flagged,Retain negative amounts in clean ledger and set is_refund=True for gross-vs-net reconciliation,4
+Month-end boundary dates assigned,Derive billing_month (YYYY-MM) directly from local timestamp and flag 1st/month-end dates,6
+Reference table raw_category_budgets validated,"Trim category_name, enforce numeric(12,2) monthly_limit, and format effective_from as YYYY-MM-DD",8
+Reference table raw_monthly_allowance validated,Enforce numeric allowance/stipend types and compute total_inflow per billing_month,6

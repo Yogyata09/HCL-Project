@@ -1,0 +1,6 @@
+{
+  "name": "SpecGrid — Data & BI Project Specification Matrix",
+  "description": "Structured portfolio and QA specification matrix for Python, Oracle SQL, and Power BI engineering projects with test case verification, acceptance criteria tracking, and CSV/Excel export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

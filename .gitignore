@@ -1,0 +1,23 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python environments, bytecode, and test/tool caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebook-generated temporary checkpoints
+notebooks/.ipynb_checkpoints/
+
+# Rebuildable local SQLite database; keep cleaned CSVs and reports versionable
+data/*.db

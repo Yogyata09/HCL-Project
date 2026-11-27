@@ -1,0 +1,7 @@
+test_id,test_name,status,details,checked_at
+TC-01,No duplicate keys,PASS,"0 duplicate keys across 301 expenses, 8 categories, 6 months",2026-11-27 18:07:19 UTC
+TC-02,No missing required fields,PASS,All 301 clean rows & SQLite records contain all 8 required fields,2026-11-27 18:07:19 UTC
+TC-03,Valid value ranges and formats,PASS,"All 301 amounts, dates, payment methods, and limits are within valid ranges",2026-11-27 18:07:19 UTC
+TC-04,Python total equals SQL total,PASS,"Exact $0.00 parity across 301 rows (Net=$17897.03, Gross=$18038.03, Refunds=$141.00)",2026-11-27 18:07:19 UTC
+TC-05,Every fact row has matching dimension row,PASS,"0 orphan fact rows across dim_date, dim_category, dim_payment_method, and dim_allowance",2026-11-27 18:07:19 UTC
+TC-06,Zero silent drops row accounting,PASS,100% row accounting: 316 raw = 301 clean + 9 quarantined + 6 duplicates,2026-11-27 18:07:19 UTC

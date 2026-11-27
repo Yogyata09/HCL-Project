@@ -1,0 +1,6 @@
+method_name,channel_group,txn_count,net_spend,avg_ticket_size
+UPI / Instant,Instant Digital,87,5520.41,63.45
+Bank Transfer,Direct Bank,68,4483.35,65.93
+Credit Card,Card Channel,69,3869.78,56.08
+Debit Card,Card Channel,71,3669.09,51.68
+Unknown / Other,Unverified Channel,6,354.4,59.07

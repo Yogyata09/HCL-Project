@@ -1,0 +1,10 @@
+expense_id,txn_timestamp,merchant,description,payment_method,amount,raw_category_hint,quarantine_reason
+EXP-0309,2026-08-08 09:00,Shell Fuel Station,Negative unlinked anomaly,Debit Card,-9999.00,Transit & Fuel,Extreme negative outlier (< -$5000)
+EXP-0305,2026-11-12 16:00,Tech Depot Electronics,Non-numeric amount,Credit Card,TBD,Shopping & Retail,Non-numeric amount string
+EXP-0304,not_a_date,Northside Coffee Roasters,Corrupt timestamp string,UPI / Instant,14.50,Dining & Coffee,Invalid or unparseable timestamp
+EXP-0303,2026-02-30 10:00,Freshmart Supermarket,Impossible calendar date,Debit Card,62.00,Groceries,Invalid or unparseable timestamp
+EXP-0307,2026-09-05 19:20,Harbor Bistro,Corrupt text in amount,Credit Card,ERROR_AMT,Dining & Coffee,Non-numeric amount string
+EXP-0299,2026-07-22 10:15,Metro Rail Pass,Blank amount record,UPI / Instant,,Transit & Fuel,Missing amount
+EXP-0306,2026-10-22 14:10,Cloud Hosting Pro,Zero-dollar auth ping,Credit Card,0.00,Software & Subscriptions,Zero-dollar amount ($0.00)
+EXP-0296,2026-10-19 18:10,Pos Terminal #5510,No description,UPI / Instant,,,Missing amount
+EXP-0310,2026-07-15 25:61,Fibernet Telecom,Invalid hour/minute,Bank Transfer,79.00,Utilities & Bills,Invalid or unparseable timestamp

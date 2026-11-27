@@ -1,0 +1,7 @@
+billing_month,merchant,occurrences,uncategorised_spend,latest_txn,rule_priority
+2026-11,Vendor Ref 9001,1,45.0,2026-11-17 11:50:00,High Priority Rule
+2026-11,Unknown Merchant,1,41.5,2026-11-04 12:05:00,High Priority Rule
+2026-11,Pos Terminal #8842,1,34.5,2026-11-26 16:42:00,High Priority Rule
+2026-11,Vendor Ref 4091,1,28.0,2026-11-27 08:15:00,High Priority Rule
+2026-09,Unknown Merchant,1,12.0,2026-09-28 08:30:00,Low Value Unmapped
+2026-08,Unknown Merchant,1,19.99,2026-08-14 11:00:00,Low Value Unmapped

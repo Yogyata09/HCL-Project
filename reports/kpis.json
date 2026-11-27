@@ -1,0 +1,156 @@
+{
+  "latest_billing_month": "2026-11",
+  "overall": {
+    "total_transactions": 301,
+    "gross_spend": 18038.03,
+    "refunds_credited": 141.0,
+    "net_spend": 17897.03,
+    "categorisation_rate_pct": 98.01,
+    "source_parity_delta": 0.0
+  },
+  "latest_month_summary": {
+    "billing_month": "2026-11",
+    "txn_count": 57,
+    "gross_spend": 3513.38,
+    "refunds_credited": 63.5,
+    "net_spend": 3449.88,
+    "allowance_inflow": 1800.0,
+    "allowance_surplus": -1649.88,
+    "budget_cap": 1780.0,
+    "budget_variance": -1669.88,
+    "budget_utilisation_pct": 193.81,
+    "categorisation_rate_pct": 92.98,
+    "uncategorised_spend": 149.0,
+    "uncategorised_count": 4
+  },
+  "latest_month_breached_categories": [
+    {
+      "category_name": "Dining & Coffee",
+      "net_spend": 560.07,
+      "monthly_limit": 240.0,
+      "variance": -320.07
+    },
+    {
+      "category_name": "Utilities & Bills",
+      "net_spend": 680.2,
+      "monthly_limit": 360.0,
+      "variance": -320.2
+    },
+    {
+      "category_name": "Transit & Fuel",
+      "net_spend": 273.32,
+      "monthly_limit": 180.0,
+      "variance": -93.32
+    },
+    {
+      "category_name": "Software & Subscriptions",
+      "net_spend": 268.02,
+      "monthly_limit": 110.0,
+      "variance": -158.02
+    },
+    {
+      "category_name": "Healthcare",
+      "net_spend": 612.21,
+      "monthly_limit": 150.0,
+      "variance": -462.21
+    },
+    {
+      "category_name": "Shopping & Retail",
+      "net_spend": 533.04,
+      "monthly_limit": 220.0,
+      "variance": -313.04
+    }
+  ],
+  "monthly_breakdown": [
+    {
+      "billing_month": "2026-06",
+      "txn_count": 48,
+      "gross_spend": 2706.1,
+      "refunds_credited": 0.0,
+      "net_spend": 2706.1,
+      "allowance_inflow": 1500.0,
+      "allowance_surplus": -1206.1,
+      "budget_cap": 1780.0,
+      "budget_variance": -926.1,
+      "budget_utilisation_pct": 152.03,
+      "categorisation_rate_pct": 100.0,
+      "uncategorised_spend": 0.0,
+      "uncategorised_count": 0
+    },
+    {
+      "billing_month": "2026-07",
+      "txn_count": 47,
+      "gross_spend": 2787.8,
+      "refunds_credited": 0.0,
+      "net_spend": 2787.8,
+      "allowance_inflow": 1650.0,
+      "allowance_surplus": -1137.8,
+      "budget_cap": 1780.0,
+      "budget_variance": -1007.8,
+      "budget_utilisation_pct": 156.62,
+      "categorisation_rate_pct": 100.0,
+      "uncategorised_spend": 0.0,
+      "uncategorised_count": 0
+    },
+    {
+      "billing_month": "2026-08",
+      "txn_count": 48,
+      "gross_spend": 3126.95,
+      "refunds_credited": 0.0,
+      "net_spend": 3126.95,
+      "allowance_inflow": 1600.0,
+      "allowance_surplus": -1526.95,
+      "budget_cap": 1780.0,
+      "budget_variance": -1346.95,
+      "budget_utilisation_pct": 175.67,
+      "categorisation_rate_pct": 97.92,
+      "uncategorised_spend": 19.99,
+      "uncategorised_count": 1
+    },
+    {
+      "billing_month": "2026-09",
+      "txn_count": 50,
+      "gross_spend": 3206.29,
+      "refunds_credited": 48.0,
+      "net_spend": 3158.29,
+      "allowance_inflow": 1700.0,
+      "allowance_surplus": -1458.29,
+      "budget_cap": 1780.0,
+      "budget_variance": -1378.29,
+      "budget_utilisation_pct": 177.43,
+      "categorisation_rate_pct": 98.0,
+      "uncategorised_spend": 12.0,
+      "uncategorised_count": 1
+    },
+    {
+      "billing_month": "2026-10",
+      "txn_count": 51,
+      "gross_spend": 2697.51,
+      "refunds_credited": 29.5,
+      "net_spend": 2668.01,
+      "allowance_inflow": 1600.0,
+      "allowance_surplus": -1068.01,
+      "budget_cap": 1780.0,
+      "budget_variance": -888.01,
+      "budget_utilisation_pct": 149.89,
+      "categorisation_rate_pct": 100.0,
+      "uncategorised_spend": 0.0,
+      "uncategorised_count": 0
+    },
+    {
+      "billing_month": "2026-11",
+      "txn_count": 57,
+      "gross_spend": 3513.38,
+      "refunds_credited": 63.5,
+      "net_spend": 3449.88,
+      "allowance_inflow": 1800.0,
+      "allowance_surplus": -1649.88,
+      "budget_cap": 1780.0,
+      "budget_variance": -1669.88,
+      "budget_utilisation_pct": 193.81,
+      "categorisation_rate_pct": 92.98,
+      "uncategorised_spend": 149.0,
+      "uncategorised_count": 4
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+billing_month,date_window,txn_count,net_spend
+2026-06,Boundary Date (1st / Month-End),1,44.1
+2026-06,Mid-Month,47,2662.0
+2026-07,Boundary Date (1st / Month-End),1,16.4
+2026-07,Mid-Month,46,2771.4
+2026-08,Boundary Date (1st / Month-End),1,42.0
+2026-08,Mid-Month,47,3084.95
+2026-09,Boundary Date (1st / Month-End),1,88.2
+2026-09,Mid-Month,49,3070.09
+2026-10,Boundary Date (1st / Month-End),1,52.0
+2026-10,Mid-Month,50,2616.01
+2026-11,Boundary Date (1st / Month-End),1,112.75
+2026-11,Mid-Month,56,3337.13

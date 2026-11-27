@@ -1,0 +1,7 @@
+billing_month,monthly_allowance,net_spend,prev_month_spend,mom_delta,allowance_surplus,allowance_status
+2026-06,1500.0,2706.1,,0.0,-1206.1,Over Allowance
+2026-07,1650.0,2787.8,2706.1,81.7,-1137.8,Over Allowance
+2026-08,1600.0,3126.95,2787.8,339.15,-1526.95,Over Allowance
+2026-09,1700.0,3158.29,3126.95,31.34,-1458.29,Over Allowance
+2026-10,1600.0,2668.01,3158.29,-490.28,-1068.01,Over Allowance
+2026-11,1800.0,3449.88,2668.01,781.87,-1649.88,Over Allowance

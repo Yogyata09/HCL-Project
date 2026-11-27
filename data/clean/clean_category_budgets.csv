@@ -1,0 +1,9 @@
+category_id,category_name,monthly_limit,effective_from
+1,Groceries,520.0,2026-06-01
+2,Dining & Coffee,240.0,2026-06-01
+3,Utilities & Bills,360.0,2026-06-01
+4,Transit & Fuel,180.0,2026-06-01
+5,Software & Subscriptions,110.0,2026-06-01
+6,Healthcare,150.0,2026-06-01
+7,Shopping & Retail,220.0,2026-06-01
+8,Uncategorised,0.0,2026-06-01

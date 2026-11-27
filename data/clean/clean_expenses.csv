@@ -1,0 +1,302 @@
+expense_id,txn_timestamp,date_key,billing_month,is_month_end_boundary,merchant,description,category,payment_method,amount,is_refund
+EXP-0275,2026-11-19 16:18:00,20261119,2026-11,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Credit Card,24.04,False
+EXP-0224,2026-10-12 17:30:00,20261012,2026-10,False,City Electric Utility,Monthly electricity share,Utilities & Bills,Debit Card,122.58,False
+EXP-0273,2026-11-08 09:08:00,20261108,2026-11,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,UPI / Instant,144.4,False
+EXP-0114,2026-08-11 11:23:00,20260811,2026-08,False,City Electric Utility,Monthly electricity share,Utilities & Bills,Debit Card,104.87,False
+EXP-0020,2026-06-05 12:27:00,20260605,2026-06,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Debit Card,24.33,False
+EXP-0179,2026-09-05 18:23:00,20260905,2026-09,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,Bank Transfer,44.87,False
+EXP-0030,2026-06-04 19:40:00,20260604,2026-06,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,Debit Card,34.89,False
+EXP-0222,2026-10-03 08:23:00,20261003,2026-10,False,Dental Care Clinic,Routine checkup,Healthcare,Debit Card,107.38,False
+EXP-0047,2026-07-04 16:13:00,20260704,2026-07,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Credit Card,19.4,False
+EXP-0064,2026-07-02 09:56:00,20260702,2026-07,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Credit Card,56.82,False
+EXP-0057,2026-07-23 11:42:00,20260723,2026-07,False,City Electric Utility,Monthly electricity share,Utilities & Bills,UPI / Instant,100.65,False
+EXP-0052,2026-07-18 15:16:00,20260718,2026-07,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Debit Card,85.74,False
+EXP-0193,2026-10-15 13:52:00,20261015,2026-10,False,Fibernet Telecom,High-speed internet,Utilities & Bills,UPI / Instant,79.97,False
+EXP-0272,2026-11-24 15:13:00,20261124,2026-11,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Bank Transfer,89.84,False
+EXP-0203,2026-10-04 19:33:00,20261004,2026-10,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,UPI / Instant,53.17,False
+EXP-0002,2026-06-20 14:02:00,20260620,2026-06,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Credit Card,8.54,False
+EXP-0221,2026-10-27 12:37:00,20261027,2026-10,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Debit Card,37.25,False
+EXP-0180,2026-09-08 09:54:00,20260908,2026-09,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Debit Card,82.09,False
+EXP-0178,2026-09-03 19:23:00,20260903,2026-09,False,Municipal Water Utility,Water utility charge,Utilities & Bills,UPI / Instant,54.78,False
+EXP-0276,2026-11-27 13:32:00,20261127,2026-11,False,Oak Street Kitchen,Campus lunch,Dining & Coffee,Credit Card,21.62,False
+EXP-0245,2026-11-12 09:53:00,20261112,2026-11,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,Bank Transfer,111.62,False
+EXP-0060,2026-07-10 10:50:00,20260710,2026-07,False,Fibernet Telecom,High-speed internet,Utilities & Bills,UPI / Instant,88.14,False
+EXP-0058,2026-07-09 21:10:00,20260709,2026-07,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Bank Transfer,93.31,False
+EXP-0021,2026-06-18 20:11:00,20260618,2026-06,False,Municipal Water Utility,Water utility charge,Utilities & Bills,UPI / Instant,67.85,False
+EXP-0054,2026-07-07 19:28:00,20260707,2026-07,False,Municipal Water Utility,Water utility charge,Utilities & Bills,UPI / Instant,69.83,False
+EXP-0119,2026-08-04 11:07:00,20260804,2026-08,False,Metro Rail Pass,Student transit pass,Transit & Fuel,UPI / Instant,57.32,False
+EXP-0271,2026-11-17 16:24:00,20261117,2026-11,False,Oak Street Kitchen,Campus lunch,Dining & Coffee,Debit Card,45.06,False
+EXP-0001,2026-06-02 19:17:00,20260602,2026-06,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Credit Card,12.74,False
+EXP-0170,2026-09-26 11:55:00,20260926,2026-09,False,Harbor Bistro,Dinner with friends,Dining & Coffee,UPI / Instant,72.02,False
+EXP-0115,2026-08-10 08:03:00,20260810,2026-08,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Credit Card,63.29,False
+EXP-0071,2026-07-14 16:53:00,20260714,2026-07,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Bank Transfer,35.02,False
+EXP-0294,2026-09-11 14:25:00,20260911,2026-09,False,Harbor Bistro,No description,Dining & Coffee,Unknown / Other,55.0,False
+EXP-0274,2026-11-04 20:43:00,20261104,2026-11,False,Dental Care Clinic,Routine checkup,Healthcare,Bank Transfer,117.57,False
+EXP-0100,2026-08-29 18:38:00,20260829,2026-08,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Debit Card,67.22,False
+EXP-0080,2026-07-21 21:46:00,20260721,2026-07,False,Dental Care Clinic,Routine checkup,Healthcare,UPI / Instant,111.9,False
+EXP-0090,2026-07-06 17:34:00,20260706,2026-07,False,Dental Care Clinic,Routine checkup,Healthcare,UPI / Instant,47.02,False
+EXP-0078,2026-07-07 20:44:00,20260707,2026-07,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Bank Transfer,82.09,False
+EXP-0166,2026-09-03 17:23:00,20260903,2026-09,False,Dental Care Clinic,Routine checkup,Healthcare,Debit Card,99.93,False
+EXP-0163,2026-09-21 19:31:00,20260921,2026-09,False,Wholefoods Market,Pantry restock,Groceries,Bank Transfer,139.1,False
+EXP-0004,2026-06-27 21:00:00,20260627,2026-06,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Credit Card,79.15,False
+EXP-0043,2026-06-23 21:15:00,20260623,2026-06,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Bank Transfer,15.27,False
+EXP-0075,2026-07-17 17:54:00,20260717,2026-07,False,Fibernet Telecom,High-speed internet,Utilities & Bills,UPI / Instant,90.36,False
+EXP-0066,2026-07-05 14:57:00,20260705,2026-07,False,Apparel & Co Retail,Casual clothing,Shopping & Retail,Bank Transfer,93.42,False
+EXP-0040,2026-06-06 11:18:00,20260606,2026-06,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Debit Card,55.48,False
+EXP-0210,2026-10-17 19:27:00,20261017,2026-10,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,UPI / Instant,48.56,False
+EXP-0139,2026-09-05 08:40:00,20260905,2026-09,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Credit Card,110.24,False
+EXP-0184,2026-09-06 16:16:00,20260906,2026-09,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Debit Card,80.69,False
+EXP-0284,2026-09-01 00:14:00,20260901,2026-09,True,Wholefoods Market,Early morning grocery order,Groceries,Debit Card,88.2,False
+EXP-0278,2026-11-21 09:04:00,20261121,2026-11,False,Harbor Bistro,Dinner with friends,Dining & Coffee,UPI / Instant,45.96,False
+EXP-0251,2026-11-15 08:39:00,20261115,2026-11,False,Metro Rail Pass,Student transit pass,Transit & Fuel,UPI / Instant,49.11,False
+EXP-0220,2026-10-29 18:20:00,20261029,2026-10,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Debit Card,24.04,False
+EXP-0235,2026-11-21 14:09:00,20261121,2026-11,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Credit Card,35.52,False
+EXP-0206,2026-10-17 17:28:00,20261017,2026-10,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Credit Card,35.71,False
+EXP-0194,2026-10-15 13:42:00,20261015,2026-10,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Credit Card,28.2,False
+EXP-0048,2026-07-30 11:23:00,20260730,2026-07,False,Cornerstone Bakery,Bread and breakfast items,Groceries,UPI / Instant,13.13,False
+EXP-0017,2026-06-26 08:55:00,20260626,2026-06,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Credit Card,9.97,False
+EXP-0181,2026-09-03 20:21:00,20260903,2026-09,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,Credit Card,56.5,False
+EXP-0201,2026-10-02 10:17:00,20261002,2026-10,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Bank Transfer,76.62,False
+EXP-0102,2026-08-28 15:06:00,20260828,2026-08,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Bank Transfer,36.68,False
+EXP-0199,2026-10-09 21:06:00,20261009,2026-10,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Bank Transfer,74.02,False
+EXP-0097,2026-08-26 21:10:00,20260826,2026-08,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Debit Card,31.1,False
+EXP-0154,2026-09-09 19:05:00,20260909,2026-09,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Debit Card,52.36,False
+EXP-0234,2026-11-29 20:06:00,20261129,2026-11,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Debit Card,55.31,False
+EXP-0246,2026-11-03 12:58:00,20261103,2026-11,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Credit Card,82.91,False
+EXP-0167,2026-09-25 14:11:00,20260925,2026-09,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Bank Transfer,26.03,False
+EXP-0204,2026-10-13 12:46:00,20261013,2026-10,False,Oak Street Kitchen,Campus lunch,Dining & Coffee,Debit Card,25.03,False
+EXP-0076,2026-07-24 19:24:00,20260724,2026-07,False,City Electric Utility,Monthly electricity share,Utilities & Bills,Credit Card,122.19,False
+EXP-0185,2026-10-06 08:22:00,20261006,2026-10,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,Credit Card,120.43,False
+EXP-0261,2026-11-17 19:31:00,20261117,2026-11,False,Oak Street Kitchen,Campus lunch,Dining & Coffee,Bank Transfer,26.49,False
+EXP-0225,2026-10-24 09:32:00,20261024,2026-10,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Debit Card,43.85,False
+EXP-0301,2026-11-20 19:00:00,20261120,2026-11,False,Oak Street Kitchen,Missing payment channel,Dining & Coffee,Unknown / Other,32.4,False
+EXP-0159,2026-09-27 15:57:00,20260927,2026-09,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,Credit Card,61.65,False
+EXP-0176,2026-09-19 10:24:00,20260919,2026-09,False,Fibernet Telecom,High-speed internet,Utilities & Bills,UPI / Instant,79.97,False
+EXP-0148,2026-09-03 13:47:00,20260903,2026-09,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,UPI / Instant,38.65,False
+EXP-0045,2026-06-23 19:20:00,20260623,2026-06,False,City Electric Utility,Monthly electricity share,Utilities & Bills,UPI / Instant,108.13,False
+EXP-0092,2026-07-14 13:13:00,20260714,2026-07,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Bank Transfer,65.46,False
+EXP-0182,2026-09-04 21:48:00,20260904,2026-09,False,City Electric Utility,Monthly electricity share,Utilities & Bills,Credit Card,125.48,False
+EXP-0110,2026-08-11 11:25:00,20260811,2026-08,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Bank Transfer,20.45,False
+EXP-0186,2026-10-07 12:03:00,20261007,2026-10,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,UPI / Instant,42.83,False
+EXP-0229,2026-10-12 09:37:00,20261012,2026-10,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Bank Transfer,71.12,False
+EXP-0134,2026-08-15 19:31:00,20260815,2026-08,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,UPI / Instant,29.53,False
+EXP-0247,2026-11-16 17:00:00,20261116,2026-11,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Debit Card,151.82,False
+EXP-0228,2026-10-04 13:06:00,20261004,2026-10,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,UPI / Instant,40.32,False
+EXP-0169,2026-09-25 21:21:00,20260925,2026-09,False,Metro Rail Pass,Student transit pass,Transit & Fuel,UPI / Instant,67.17,False
+EXP-0032,2026-06-25 17:36:00,20260625,2026-06,False,Harbor Bistro,Dinner with friends,Dining & Coffee,UPI / Instant,57.56,False
+EXP-0192,2026-10-29 18:41:00,20261029,2026-10,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Credit Card,28.88,False
+EXP-0106,2026-08-12 08:31:00,20260812,2026-08,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,Credit Card,44.53,False
+EXP-0227,2026-10-14 14:49:00,20261014,2026-10,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Debit Card,48.53,False
+EXP-0034,2026-06-23 18:41:00,20260623,2026-06,False,Wholefoods Market,Pantry restock,Groceries,Debit Card,47.3,False
+EXP-0171,2026-09-04 20:25:00,20260904,2026-09,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,Debit Card,22.58,False
+EXP-0083,2026-07-16 09:45:00,20260716,2026-07,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Bank Transfer,57.86,False
+EXP-0146,2026-09-19 15:22:00,20260919,2026-09,False,Dental Care Clinic,Routine checkup,Healthcare,UPI / Instant,69.93,False
+EXP-0207,2026-10-13 14:07:00,20261013,2026-10,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,UPI / Instant,13.72,False
+EXP-0262,2026-11-04 14:38:00,20261104,2026-11,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Credit Card,64.75,False
+EXP-0046,2026-06-16 13:59:00,20260616,2026-06,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Debit Card,65.07,False
+EXP-0070,2026-07-08 14:42:00,20260708,2026-07,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Credit Card,90.77,False
+EXP-0140,2026-09-19 08:35:00,20260919,2026-09,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Credit Card,51.32,False
+EXP-0069,2026-07-18 12:42:00,20260718,2026-07,False,Metro Rail Pass,Student transit pass,Transit & Fuel,UPI / Instant,51.34,False
+EXP-0188,2026-10-21 08:46:00,20261021,2026-10,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Bank Transfer,90.85,False
+EXP-0023,2026-06-19 20:59:00,20260619,2026-06,False,Oak Street Kitchen,Campus lunch,Dining & Coffee,Debit Card,32.03,False
+EXP-0254,2026-11-27 09:22:00,20261127,2026-11,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,Debit Card,32.13,False
+EXP-0174,2026-09-22 09:40:00,20260922,2026-09,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Bank Transfer,92.19,False
+EXP-0209,2026-10-08 20:08:00,20261008,2026-10,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Bank Transfer,65.57,False
+EXP-0240,2026-11-29 12:03:00,20261129,2026-11,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Bank Transfer,69.52,False
+EXP-0285,2026-09-17 16:00:00,20260917,2026-09,False,Apparel & Co Retail,Returned jacket refund credit,Shopping & Retail,Credit Card,-48.0,True
+EXP-0165,2026-09-22 09:57:00,20260922,2026-09,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Debit Card,68.55,False
+EXP-0198,2026-10-11 17:19:00,20261011,2026-10,False,Wholefoods Market,Pantry restock,Groceries,Credit Card,78.96,False
+EXP-0125,2026-08-10 20:50:00,20260810,2026-08,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Credit Card,85.63,False
+EXP-0277,2026-11-27 15:01:00,20261127,2026-11,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Bank Transfer,76.91,False
+EXP-0018,2026-06-21 09:24:00,20260621,2026-06,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,UPI / Instant,34.08,False
+EXP-0237,2026-11-09 16:15:00,20261109,2026-11,False,Dental Care Clinic,Routine checkup,Healthcare,UPI / Instant,68.21,False
+EXP-0008,2026-06-20 11:45:00,20260620,2026-06,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,Credit Card,24.92,False
+EXP-0218,2026-10-09 09:09:00,20261009,2026-10,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Credit Card,42.17,False
+EXP-0151,2026-09-04 15:50:00,20260904,2026-09,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Bank Transfer,92.81,False
+EXP-0109,2026-08-24 15:41:00,20260824,2026-08,False,Fibernet Telecom,High-speed internet,Utilities & Bills,UPI / Instant,88.49,False
+EXP-0112,2026-08-10 12:16:00,20260810,2026-08,False,Dental Care Clinic,Routine checkup,Healthcare,Credit Card,62.29,False
+EXP-0061,2026-07-09 11:52:00,20260709,2026-07,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Bank Transfer,153.58,False
+EXP-0241,2026-11-24 21:33:00,20261124,2026-11,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Bank Transfer,28.2,False
+EXP-0147,2026-09-29 11:44:00,20260929,2026-09,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,UPI / Instant,27.55,False
+EXP-0065,2026-07-03 09:38:00,20260703,2026-07,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Bank Transfer,64.56,False
+EXP-0292,2026-11-27 08:15:00,20261127,2026-11,False,Vendor Ref 4091,Unclassified direct debit,Uncategorised,Bank Transfer,28.0,False
+EXP-0027,2026-06-08 16:48:00,20260608,2026-06,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Credit Card,51.5,False
+EXP-0089,2026-07-15 15:01:00,20260715,2026-07,False,Municipal Water Utility,Water utility charge,Utilities & Bills,UPI / Instant,62.5,False
+EXP-0053,2026-07-28 12:02:00,20260728,2026-07,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Credit Card,15.18,False
+EXP-0172,2026-09-20 14:52:00,20260920,2026-09,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Bank Transfer,73.73,False
+EXP-0006,2026-06-05 13:54:00,20260605,2026-06,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,Bank Transfer,29.32,False
+EXP-0113,2026-08-08 11:47:00,20260808,2026-08,False,Oak Street Kitchen,Campus lunch,Dining & Coffee,Bank Transfer,30.46,False
+EXP-0257,2026-11-03 12:12:00,20261103,2026-11,False,Dental Care Clinic,Routine checkup,Healthcare,Credit Card,48.29,False
+EXP-0049,2026-07-21 20:41:00,20260721,2026-07,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Bank Transfer,56.16,False
+EXP-0263,2026-11-05 09:20:00,20261105,2026-11,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Bank Transfer,44.44,False
+EXP-0009,2026-06-29 11:55:00,20260629,2026-06,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Bank Transfer,9.82,False
+EXP-0270,2026-11-12 18:17:00,20261112,2026-11,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,Debit Card,26.49,False
+EXP-0291,2026-11-26 16:42:00,20261126,2026-11,False,Pos Terminal #8842,Unmapped campus vendor,Uncategorised,Debit Card,34.5,False
+EXP-0256,2026-11-24 15:40:00,20261124,2026-11,False,Dental Care Clinic,Routine checkup,Healthcare,Credit Card,58.67,False
+EXP-0135,2026-08-16 09:20:00,20260816,2026-08,False,Wholefoods Market,Pantry restock,Groceries,Debit Card,66.55,False
+EXP-0044,2026-06-21 09:26:00,20260621,2026-06,False,Wholefoods Market,Pantry restock,Groceries,Bank Transfer,117.17,False
+EXP-0123,2026-08-07 08:26:00,20260807,2026-08,False,Cornerstone Bakery,Bread and breakfast items,Groceries,UPI / Instant,16.11,False
+EXP-0211,2026-10-18 16:53:00,20261018,2026-10,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Bank Transfer,87.05,False
+EXP-0059,2026-07-07 19:59:00,20260707,2026-07,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,UPI / Instant,66.87,False
+EXP-0219,2026-10-07 20:40:00,20261007,2026-10,False,Cornerstone Bakery,Bread and breakfast items,Groceries,UPI / Instant,16.89,False
+EXP-0232,2026-10-18 13:01:00,20261018,2026-10,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Credit Card,33.13,False
+EXP-0007,2026-06-19 09:59:00,20260619,2026-06,False,Dental Care Clinic,Routine checkup,Healthcare,Bank Transfer,73.39,False
+EXP-0286,2026-10-12 13:20:00,20261012,2026-10,False,Tech Depot Electronics,Defective cable refund,Shopping & Retail,Credit Card,-29.5,True
+EXP-0107,2026-08-27 12:21:00,20260827,2026-08,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,Bank Transfer,33.75,False
+EXP-0029,2026-06-04 13:01:00,20260604,2026-06,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Credit Card,84.41,False
+EXP-0085,2026-07-15 14:21:00,20260715,2026-07,False,Cornerstone Bakery,Bread and breakfast items,Groceries,UPI / Instant,17.77,False
+EXP-0095,2026-08-08 21:01:00,20260808,2026-08,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Credit Card,85.5,False
+EXP-0005,2026-06-10 10:13:00,20260610,2026-06,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Bank Transfer,56.29,False
+EXP-0200,2026-10-20 11:51:00,20261020,2026-10,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Debit Card,64.31,False
+EXP-0162,2026-09-20 12:44:00,20260920,2026-09,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,UPI / Instant,34.4,False
+EXP-0145,2026-09-25 12:53:00,20260925,2026-09,False,Metro Rail Pass,Student transit pass,Transit & Fuel,UPI / Instant,58.48,False
+EXP-0295,2026-10-03 09:40:00,20261003,2026-10,False,Freshmart Supermarket,Missing payment method,Groceries,Unknown / Other,73.2,False
+EXP-0269,2026-11-13 13:28:00,20261113,2026-11,False,Dental Care Clinic,Routine checkup,Healthcare,Credit Card,102.23,False
+EXP-0183,2026-09-12 20:09:00,20260912,2026-09,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Debit Card,91.03,False
+EXP-0202,2026-10-02 10:55:00,20261002,2026-10,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,UPI / Instant,28.02,False
+EXP-0189,2026-10-03 15:54:00,20261003,2026-10,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,Debit Card,74.99,False
+EXP-0152,2026-09-22 09:54:00,20260922,2026-09,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,UPI / Instant,28.86,False
+EXP-0077,2026-07-30 20:55:00,20260730,2026-07,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,Debit Card,118.1,False
+EXP-0158,2026-09-17 17:09:00,20260917,2026-09,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Bank Transfer,72.66,False
+EXP-0191,2026-10-14 17:33:00,20261014,2026-10,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,UPI / Instant,29.8,False
+EXP-0308,2026-11-17 11:50:00,20261117,2026-11,False,Vendor Ref 9001,Unsupported payment channel,Uncategorised,Unknown / Other,45.0,False
+EXP-0259,2026-11-11 13:55:00,20261111,2026-11,False,City Electric Utility,Monthly electricity share,Utilities & Bills,Bank Transfer,137.95,False
+EXP-0195,2026-10-04 09:53:00,20261004,2026-10,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,UPI / Instant,36.95,False
+EXP-0084,2026-07-06 10:14:00,20260706,2026-07,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Credit Card,14.89,False
+EXP-0279,2026-11-28 17:04:00,20261128,2026-11,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Bank Transfer,21.27,False
+EXP-0252,2026-11-18 13:04:00,20261118,2026-11,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Debit Card,25.16,False
+EXP-0156,2026-09-11 13:23:00,20260911,2026-09,False,Wholefoods Market,Pantry restock,Groceries,Credit Card,88.84,False
+EXP-0039,2026-06-14 08:24:00,20260614,2026-06,False,Oak Street Kitchen,Campus lunch,Dining & Coffee,UPI / Instant,23.02,False
+EXP-0117,2026-08-07 08:16:00,20260807,2026-08,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,UPI / Instant,55.64,False
+EXP-0133,2026-08-13 14:21:00,20260813,2026-08,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Debit Card,69.95,False
+EXP-0122,2026-08-22 11:16:00,20260822,2026-08,False,City Electric Utility,Monthly electricity share,Utilities & Bills,Credit Card,131.32,False
+EXP-0086,2026-07-14 20:37:00,20260714,2026-07,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Debit Card,62.3,False
+EXP-0036,2026-06-16 11:55:00,20260616,2026-06,False,Municipal Water Utility,Water utility charge,Utilities & Bills,UPI / Instant,86.55,False
+EXP-0010,2026-06-07 13:22:00,20260607,2026-06,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,Bank Transfer,30.8,False
+EXP-0287,2026-10-31 23:56:00,20261031,2026-10,True,Metro Rail Pass,Oct boundary pass reload,Transit & Fuel,UPI / Instant,52.0,False
+EXP-0011,2026-06-21 18:10:00,20260621,2026-06,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Credit Card,17.61,False
+EXP-0129,2026-08-16 09:38:00,20260816,2026-08,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Debit Card,30.58,False
+EXP-0212,2026-10-15 08:29:00,20261015,2026-10,False,Wholefoods Market,Pantry restock,Groceries,Bank Transfer,150.15,False
+EXP-0131,2026-08-20 08:48:00,20260820,2026-08,False,Municipal Water Utility,Water utility charge,Utilities & Bills,UPI / Instant,79.03,False
+EXP-0297,2026-11-04 12:05:00,20261104,2026-11,False,Unknown Merchant,Missing merchant and hint,Uncategorised,Credit Card,41.5,False
+EXP-0051,2026-07-10 12:38:00,20260710,2026-07,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Bank Transfer,38.95,False
+EXP-0037,2026-06-03 18:34:00,20260603,2026-06,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Debit Card,27.82,False
+EXP-0302,2026-09-28 08:30:00,20260928,2026-09,False,Unknown Merchant,Cash desk receipt,Uncategorised,Debit Card,12.0,False
+EXP-0143,2026-09-16 16:09:00,20260916,2026-09,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Credit Card,77.66,False
+EXP-0087,2026-07-17 08:22:00,20260717,2026-07,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,UPI / Instant,27.96,False
+EXP-0096,2026-08-20 11:29:00,20260820,2026-08,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Bank Transfer,24.34,False
+EXP-0243,2026-11-28 15:56:00,20261128,2026-11,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Debit Card,76.54,False
+EXP-0025,2026-06-20 09:05:00,20260620,2026-06,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Debit Card,89.15,False
+EXP-0033,2026-06-05 09:42:00,20260605,2026-06,False,City Electric Utility,Monthly electricity share,Utilities & Bills,UPI / Instant,118.71,False
+EXP-0290,2026-11-19 15:30:00,20261119,2026-11,False,Tech Depot Electronics,Returned mouse refund,Shopping & Retail,Credit Card,-39.0,True
+EXP-0157,2026-09-07 10:05:00,20260907,2026-09,False,Oak Street Kitchen,Campus lunch,Dining & Coffee,UPI / Instant,34.72,False
+EXP-0283,2026-08-31 23:51:00,20260831,2026-08,True,Cloud Hosting Pro,Month-end billing boundary,Software & Subscriptions,Credit Card,42.0,False
+EXP-0160,2026-09-20 12:40:00,20260920,2026-09,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,Bank Transfer,62.41,False
+EXP-0072,2026-07-16 15:28:00,20260716,2026-07,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,UPI / Instant,45.03,False
+EXP-0141,2026-09-16 09:41:00,20260916,2026-09,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,UPI / Instant,27.72,False
+EXP-0230,2026-10-06 17:45:00,20261006,2026-10,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,Bank Transfer,47.14,False
+EXP-0116,2026-08-05 21:00:00,20260805,2026-08,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,UPI / Instant,105.37,False
+EXP-0244,2026-11-18 13:15:00,20261118,2026-11,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,Debit Card,30.58,False
+EXP-0099,2026-08-04 17:44:00,20260804,2026-08,False,City Electric Utility,Monthly electricity share,Utilities & Bills,Credit Card,140.68,False
+EXP-0019,2026-06-23 19:07:00,20260623,2026-06,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,Bank Transfer,107.76,False
+EXP-0268,2026-11-26 18:23:00,20261126,2026-11,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Debit Card,76.95,False
+EXP-0142,2026-09-18 19:17:00,20260918,2026-09,False,Metro Rail Pass,Student transit pass,Transit & Fuel,UPI / Instant,51.62,False
+EXP-0093,2026-08-10 20:53:00,20260810,2026-08,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,Debit Card,31.65,False
+EXP-0265,2026-11-21 14:17:00,20261121,2026-11,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,Debit Card,48.86,False
+EXP-0144,2026-09-26 20:54:00,20260926,2026-09,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Bank Transfer,63.67,False
+EXP-0014,2026-06-20 19:20:00,20260620,2026-06,False,City Electric Utility,Monthly electricity share,Utilities & Bills,UPI / Instant,106.69,False
+EXP-0103,2026-08-24 10:27:00,20260824,2026-08,False,Dental Care Clinic,Routine checkup,Healthcare,Bank Transfer,58.21,False
+EXP-0012,2026-06-10 18:44:00,20260610,2026-06,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,Bank Transfer,35.71,False
+EXP-0223,2026-10-21 17:32:00,20261021,2026-10,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Debit Card,14.92,False
+EXP-0104,2026-08-16 14:52:00,20260816,2026-08,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Bank Transfer,127.34,False
+EXP-0300,2026-06-18 15:45:00,20260618,2026-06,False,City Electric Utility,No description,Utilities & Bills,Unknown / Other,121.0,False
+EXP-0094,2026-08-13 11:41:00,20260813,2026-08,False,Wholefoods Market,Pantry restock,Groceries,Debit Card,43.58,False
+EXP-0187,2026-10-17 15:49:00,20261017,2026-10,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Debit Card,14.52,False
+EXP-0068,2026-07-23 13:39:00,20260723,2026-07,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Debit Card,13.65,False
+EXP-0035,2026-06-09 11:12:00,20260609,2026-06,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Credit Card,20.18,False
+EXP-0111,2026-08-17 16:33:00,20260817,2026-08,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,Bank Transfer,36.44,False
+EXP-0028,2026-06-23 18:23:00,20260623,2026-06,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,UPI / Instant,32.14,False
+EXP-0217,2026-10-18 16:12:00,20261018,2026-10,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Bank Transfer,29.6,False
+EXP-0003,2026-06-19 11:45:00,20260619,2026-06,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,UPI / Instant,104.04,False
+EXP-0138,2026-08-10 16:08:00,20260810,2026-08,False,City Electric Utility,Monthly electricity share,Utilities & Bills,UPI / Instant,146.02,False
+EXP-0282,2026-07-01 00:09:00,20260701,2026-07,True,Cornerstone Bakery,Start-of-month midnight order,Groceries,Debit Card,16.4,False
+EXP-0121,2026-08-11 17:39:00,20260811,2026-08,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Debit Card,18.01,False
+EXP-0258,2026-11-11 16:25:00,20261111,2026-11,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,UPI / Instant,57.56,False
+EXP-0216,2026-10-25 13:14:00,20261025,2026-10,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Credit Card,48.32,False
+EXP-0249,2026-11-11 09:03:00,20261111,2026-11,False,Fibernet Telecom,High-speed internet,Utilities & Bills,UPI / Instant,72.87,False
+EXP-0267,2026-11-29 17:43:00,20261129,2026-11,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Debit Card,79.47,False
+EXP-0266,2026-11-13 16:51:00,20261113,2026-11,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,Credit Card,41.5,False
+EXP-0236,2026-11-15 13:43:00,20261115,2026-11,False,Wholefoods Market,Pantry restock,Groceries,UPI / Instant,124.95,False
+EXP-0013,2026-06-09 21:02:00,20260609,2026-06,False,Wholefoods Market,Pantry restock,Groceries,UPI / Instant,135.63,False
+EXP-0091,2026-07-04 18:27:00,20260704,2026-07,False,Freshmart Supermarket,Weekly groceries and produce,Groceries,UPI / Instant,43.88,False
+EXP-0150,2026-09-05 16:58:00,20260905,2026-09,False,Dental Care Clinic,Routine checkup,Healthcare,Credit Card,79.27,False
+EXP-0056,2026-07-15 10:02:00,20260715,2026-07,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Debit Card,45.89,False
+EXP-0062,2026-07-09 08:42:00,20260709,2026-07,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Bank Transfer,71.37,False
+EXP-0118,2026-08-14 15:04:00,20260814,2026-08,False,Cornerstone Bakery,Bread and breakfast items,Groceries,Debit Card,18.39,False
+EXP-0130,2026-08-02 09:14:00,20260802,2026-08,False,Municipal Water Utility,Water utility charge,Utilities & Bills,Debit Card,88.29,False
+EXP-0101,2026-08-23 13:04:00,20260823,2026-08,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Bank Transfer,40.3,False
+EXP-0242,2026-11-10 15:57:00,20261110,2026-11,False,Oak Street Kitchen,Campus lunch,Dining & Coffee,UPI / Instant,31.45,False
+EXP-0250,2026-11-21 16:01:00,20261121,2026-11,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Credit Card,113.47,False
+EXP-0288,2026-11-01 00:06:00,20261101,2026-11,True,Freshmart Supermarket,Nov boundary grocery run,Groceries,Debit Card,112.75,False
+EXP-0253,2026-11-03 18:24:00,20261103,2026-11,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Bank Transfer,162.35,False
+EXP-0120,2026-08-26 16:24:00,20260826,2026-08,False,Fibernet Telecom,High-speed internet,Utilities & Bills,UPI / Instant,79.87,False
+EXP-0132,2026-08-10 10:37:00,20260810,2026-08,False,Dental Care Clinic,Routine checkup,Healthcare,UPI / Instant,77.69,False
+EXP-0260,2026-11-15 14:47:00,20261115,2026-11,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,UPI / Instant,40.47,False
+EXP-0041,2026-06-25 13:03:00,20260625,2026-06,False,Wholefoods Market,Pantry restock,Groceries,UPI / Instant,41.27,False
+EXP-0196,2026-10-27 10:35:00,20261027,2026-10,False,Cloud Hosting Pro,Student project server,Software & Subscriptions,Bank Transfer,24.52,False
+EXP-0098,2026-08-20 18:58:00,20260820,2026-08,False,Metro Rail Pass,Student transit pass,Transit & Fuel,UPI / Instant,73.33,False
+EXP-0281,2026-06-30 23:54:00,20260630,2026-06,True,Shell Fuel Station,Month-end boundary fuel,Transit & Fuel,Credit Card,44.1,False
+EXP-0168,2026-09-28 10:16:00,20260928,2026-09,False,Municipal Water Utility,Water utility charge,Utilities & Bills,UPI / Instant,86.13,False
+EXP-0082,2026-07-28 18:17:00,20260728,2026-07,False,Fibernet Telecom,High-speed internet,Utilities & Bills,UPI / Instant,90.27,False
+EXP-0128,2026-08-24 12:44:00,20260824,2026-08,False,Dental Care Clinic,Routine checkup,Healthcare,Bank Transfer,75.19,False
+EXP-0215,2026-10-09 14:37:00,20261009,2026-10,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Debit Card,16.71,False
+EXP-0197,2026-10-13 21:42:00,20261013,2026-10,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,UPI / Instant,62.06,False
+EXP-0026,2026-06-06 18:30:00,20260606,2026-06,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Credit Card,91.23,False
+EXP-0050,2026-07-30 10:16:00,20260730,2026-07,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Debit Card,9.44,False
+EXP-0073,2026-07-23 09:18:00,20260723,2026-07,False,Oak Street Kitchen,Campus lunch,Dining & Coffee,Debit Card,31.53,False
+EXP-0127,2026-08-27 12:38:00,20260827,2026-08,False,Oak Street Kitchen,Campus lunch,Dining & Coffee,Bank Transfer,39.46,False
+EXP-0231,2026-10-28 10:42:00,20261028,2026-10,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Debit Card,46.11,False
+EXP-0137,2026-08-18 13:39:00,20260818,2026-08,False,City Electric Utility,Monthly electricity share,Utilities & Bills,UPI / Instant,136.6,False
+EXP-0063,2026-07-26 12:22:00,20260726,2026-07,False,Cornerstone Bakery,Bread and breakfast items,Groceries,UPI / Instant,19.55,False
+EXP-0239,2026-11-18 16:26:00,20261118,2026-11,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,Credit Card,47.99,False
+EXP-0124,2026-08-11 19:18:00,20260811,2026-08,False,Fibernet Telecom,High-speed internet,Utilities & Bills,UPI / Instant,88.2,False
+EXP-0055,2026-07-04 19:57:00,20260704,2026-07,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Debit Card,10.3,False
+EXP-0264,2026-11-07 19:28:00,20261107,2026-11,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Debit Card,32.58,False
+EXP-0190,2026-10-04 09:20:00,20261004,2026-10,False,Dental Care Clinic,Routine checkup,Healthcare,Debit Card,90.62,False
+EXP-0067,2026-07-02 16:59:00,20260702,2026-07,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Credit Card,55.33,False
+EXP-0205,2026-10-07 20:39:00,20261007,2026-10,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Debit Card,27.53,False
+EXP-0177,2026-09-15 18:06:00,20260915,2026-09,False,Harbor Bistro,Dinner with friends,Dining & Coffee,UPI / Instant,83.19,False
+EXP-0164,2026-09-21 20:22:00,20260921,2026-09,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Credit Card,72.23,False
+EXP-0161,2026-09-08 14:54:00,20260908,2026-09,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Credit Card,54.33,False
+EXP-0074,2026-07-23 12:14:00,20260723,2026-07,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Credit Card,91.62,False
+EXP-0175,2026-09-06 08:02:00,20260906,2026-09,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,UPI / Instant,14.26,False
+EXP-0105,2026-08-28 09:17:00,20260828,2026-08,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Credit Card,94.09,False
+EXP-0238,2026-11-13 18:36:00,20261113,2026-11,False,City Electric Utility,Monthly electricity share,Utilities & Bills,UPI / Instant,149.14,False
+EXP-0213,2026-10-24 18:26:00,20261024,2026-10,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,UPI / Instant,27.69,False
+EXP-0226,2026-10-16 16:33:00,20261016,2026-10,False,Dental Care Clinic,Routine checkup,Healthcare,Bank Transfer,90.74,False
+EXP-0081,2026-07-30 10:47:00,20260730,2026-07,False,Dental Care Clinic,Routine checkup,Healthcare,UPI / Instant,109.61,False
+EXP-0031,2026-06-04 16:15:00,20260604,2026-06,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,UPI / Instant,29.14,False
+EXP-0038,2026-06-07 14:31:00,20260607,2026-06,False,Fibernet Telecom,High-speed internet,Utilities & Bills,UPI / Instant,80.88,False
+EXP-0233,2026-11-26 15:12:00,20261126,2026-11,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Credit Card,27.06,False
+EXP-0153,2026-09-29 16:02:00,20260929,2026-09,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Credit Card,111.44,False
+EXP-0208,2026-10-03 11:25:00,20261003,2026-10,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Debit Card,74.38,False
+EXP-0126,2026-08-22 10:58:00,20260822,2026-08,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Credit Card,73.77,False
+EXP-0248,2026-11-19 19:38:00,20261119,2026-11,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Debit Card,61.47,False
+EXP-0155,2026-09-16 10:44:00,20260916,2026-09,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Debit Card,14.14,False
+EXP-0149,2026-09-17 08:08:00,20260917,2026-09,False,Harbor Bistro,Dinner with friends,Dining & Coffee,Bank Transfer,59.66,False
+EXP-0280,2026-11-16 18:33:00,20261116,2026-11,False,Dental Care Clinic,Routine checkup,Healthcare,Credit Card,70.84,False
+EXP-0255,2026-11-06 08:22:00,20261106,2026-11,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Credit Card,39.84,False
+EXP-0016,2026-06-20 14:23:00,20260620,2026-06,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Credit Card,25.97,False
+EXP-0214,2026-10-07 20:39:00,20261007,2026-10,False,Shell Fuel Station,Scooter fuel fill,Transit & Fuel,Bank Transfer,36.4,False
+EXP-0293,2026-08-14 11:00:00,20260814,2026-08,False,Unknown Merchant,Blank merchant entry,Uncategorised,Debit Card,19.99,False
+EXP-0108,2026-08-08 09:15:00,20260808,2026-08,False,Apparel & Co Retail,Casual clothing,Shopping & Retail,UPI / Instant,109.21,False
+EXP-0136,2026-08-29 16:52:00,20260829,2026-08,False,Saas Analytics Suite,Data tool monthly seat,Software & Subscriptions,UPI / Instant,48.64,False
+EXP-0024,2026-06-02 09:59:00,20260602,2026-06,False,Tech Depot Electronics,Cables and accessories,Shopping & Retail,Bank Transfer,75.82,False
+EXP-0042,2026-06-07 08:32:00,20260607,2026-06,False,Apparel & Co Retail,Casual clothing,Shopping & Retail,UPI / Instant,38.81,False
+EXP-0015,2026-06-06 12:08:00,20260606,2026-06,False,Dental Care Clinic,Routine checkup,Healthcare,UPI / Instant,63.5,False
+EXP-0022,2026-06-28 18:32:00,20260628,2026-06,False,Metro Rail Pass,Student transit pass,Transit & Fuel,Credit Card,59.36,False
+EXP-0289,2026-11-09 11:40:00,20261109,2026-11,False,Freshmart Supermarket,Damaged produce refund,Groceries,Debit Card,-24.5,True
+EXP-0173,2026-09-17 08:39:00,20260917,2026-09,False,Fibernet Telecom,High-speed internet,Utilities & Bills,Bank Transfer,94.18,False
+EXP-0088,2026-07-19 19:47:00,20260719,2026-07,False,Medplus Pharmacy,Pharmacy & wellness,Healthcare,Credit Card,42.31,False
+EXP-0079,2026-07-16 10:51:00,20260716,2026-07,False,Northside Coffee Roasters,Coffee and snacks,Dining & Coffee,Bank Transfer,18.35,False
+EXP-0298,2026-11-15 17:30:00,20261115,2026-11,False,Medplus Pharmacy,No description,Healthcare,Unknown / Other,27.8,False

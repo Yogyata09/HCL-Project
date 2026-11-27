@@ -1,0 +1,7 @@
+expense_id,txn_timestamp,merchant,description,payment_method,amount,raw_category_hint,removal_reason
+EXP-0100,2026-08-29 18:38,Metro Rail Pass,Student transit pass,Debit Card,67.22,Transit & Fuel,Duplicate expense_id
+EXP-0146,2026-09-19 15:22,Dental Care Clinic,Routine checkup,UPI / Instant,69.93,Healthcare,Duplicate expense_id
+EXP-0043,2026-06-23 21:15,  CORNERSTONE BAKERY  ,Bread and breakfast items,bank xfer,15.27,Groceries,Duplicate expense_id
+EXP-0006,2026-06-05 13:54,SaaS Analytics Suite,Data tool monthly seat,Bank Transfer,29.32,Software & Subscriptions,Duplicate expense_id
+EXP-0211,2026-10-18 16:53,FiberNet Telecom,High-speed internet,Bank Transfer,87.05,,Duplicate expense_id
+EXP-0261,2026-11-17 19:31,Oak Street Kitchen,Campus lunch,Bank Transfer,26.49,Dining & Coffee,Duplicate expense_id

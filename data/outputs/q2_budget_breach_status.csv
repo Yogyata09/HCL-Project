@@ -1,0 +1,46 @@
+billing_month,category_name,net_spend,monthly_limit,variance_amt,budget_status
+2026-11,Healthcare,612.21,150.0,-462.21,Budget Breach
+2026-11,Utilities & Bills,680.2,360.0,-320.2,Budget Breach
+2026-11,Dining & Coffee,560.07,240.0,-320.07,Budget Breach
+2026-11,Shopping & Retail,533.04,220.0,-313.04,Budget Breach
+2026-11,Software & Subscriptions,268.02,110.0,-158.02,Budget Breach
+2026-11,Uncategorised,149.0,0.0,-149.0,Needs Classification
+2026-11,Transit & Fuel,273.32,180.0,-93.32,Budget Breach
+2026-11,Groceries,374.02,520.0,145.98,Within Budget
+2026-10,Transit & Fuel,574.77,180.0,-394.77,Budget Breach
+2026-10,Healthcare,419.64,150.0,-269.64,Budget Breach
+2026-10,Groceries,688.62,520.0,-168.62,Budget Breach
+2026-10,Utilities & Bills,521.38,360.0,-161.38,Budget Breach
+2026-10,Software & Subscriptions,127.37,110.0,-17.37,Budget Breach
+2026-10,Dining & Coffee,254.76,240.0,-14.76,Budget Breach
+2026-10,Shopping & Retail,81.47,220.0,138.53,Within Budget
+2026-09,Utilities & Bills,1065.8,360.0,-705.8,Budget Breach
+2026-09,Dining & Coffee,602.76,240.0,-362.76,Budget Breach
+2026-09,Transit & Fuel,388.86,180.0,-208.86,Budget Breach
+2026-09,Healthcare,287.78,150.0,-137.78,Budget Breach
+2026-09,Software & Subscriptions,193.12,110.0,-83.12,Budget Breach
+2026-09,Uncategorised,12.0,0.0,-12.0,Needs Classification
+2026-09,Shopping & Retail,173.68,220.0,46.32,Within Budget
+2026-09,Groceries,434.29,520.0,85.71,Within Budget
+2026-08,Utilities & Bills,1422.36,360.0,-1062.36,Budget Breach
+2026-08,Shopping & Retail,442.45,220.0,-222.45,Budget Breach
+2026-08,Healthcare,368.37,150.0,-218.37,Budget Breach
+2026-08,Software & Subscriptions,237.01,110.0,-127.01,Budget Breach
+2026-08,Transit & Fuel,283.04,180.0,-103.04,Budget Breach
+2026-08,Uncategorised,19.99,0.0,-19.99,Needs Classification
+2026-08,Dining & Coffee,188.65,240.0,51.35,Within Budget
+2026-08,Groceries,165.08,520.0,354.92,Within Budget
+2026-07,Utilities & Bills,1142.64,360.0,-782.64,Budget Breach
+2026-07,Healthcare,443.65,150.0,-293.65,Budget Breach
+2026-07,Dining & Coffee,357.94,240.0,-117.94,Budget Breach
+2026-07,Transit & Fuel,244.37,180.0,-64.37,Budget Breach
+2026-07,Shopping & Retail,247.0,220.0,-27.0,Budget Breach
+2026-07,Software & Subscriptions,27.96,110.0,82.04,Within Budget
+2026-07,Groceries,324.24,520.0,195.76,Within Budget
+2026-06,Utilities & Bills,942.52,360.0,-582.52,Budget Breach
+2026-06,Groceries,649.27,520.0,-129.27,Budget Breach
+2026-06,Healthcare,248.44,150.0,-98.44,Budget Breach
+2026-06,Transit & Fuel,278.29,180.0,-98.29,Budget Breach
+2026-06,Software & Subscriptions,152.89,110.0,-42.89,Budget Breach
+2026-06,Dining & Coffee,264.58,240.0,-24.58,Budget Breach
+2026-06,Shopping & Retail,170.11,220.0,49.89,Within Budget
